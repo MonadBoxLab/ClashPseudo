@@ -9,7 +9,7 @@ require (
 	github.com/metacubex/mihomo v1.19.34
 	github.com/metacubex/sing-tun v0.4.29
 	github.com/metacubex/tls v0.1.9
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	github.com/sirupsen/logrus v1.10.2
 	go.yaml.in/yaml/v3 v3.0.6
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb

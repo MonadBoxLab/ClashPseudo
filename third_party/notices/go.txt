@@ -9714,11 +9714,11 @@ upstream project. See LICENSE for the applicable license.
 
 
 ========================================================================
-github.com/miekg/dns v1.1.73
-https://pkg.go.dev/github.com/miekg/dns@v1.1.73
-模块 Sum：h1:uhT8nJxmTrPJYClxVxTCX+CVn6qnzSiybRk72Z6DgrE=
-GoModSum：h1:RW2Obtfd5NZHvOFe3zYG0W8koWOQtAzyHaLo8vASBuQ=
-模块 zip SHA-256：bbed3c53b503db53002598615bf9bdb59918a6f9d72bd9151e0c52ab19e22a6f
+github.com/miekg/dns v1.1.74
+https://pkg.go.dev/github.com/miekg/dns@v1.1.74
+模块 Sum：h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
+GoModSum：h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
+模块 zip SHA-256：185cba65412b17aabb691752f57e3df6d1b5d009f13dc5f6fd7704495ce064c3
 
 --- AUTHORS | SHA-256 74a7b790488334d8a15bb0349ef1ceed3d4bb107f1c175460d5049217f0b5b89 ---
 Miek Gieben <miek@miek.nl>

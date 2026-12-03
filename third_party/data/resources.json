@@ -1,5 +1,5 @@
 {
-  "application": "0.2.16+23",
+  "application": "0.2.17+24",
   "dependencies": {
     "android": {
       "androidx.test:runner": {
@@ -35,7 +35,7 @@
         "selected": "v0.1.9"
       },
       "github.com/miekg/dns": {
-        "selected": "v1.1.73"
+        "selected": "v1.1.74"
       },
       "github.com/oschwald/maxminddb-golang": {
         "selected": "v1.13.1"
@@ -73,7 +73,7 @@
         "selected": "0.20.3"
       },
       "vector_graphics_compiler": {
-        "selected": "1.3.7"
+        "selected": "1.3.8"
       },
       "yaml": {
         "selected": "3.1.4"
@@ -105,26 +105,26 @@
   "resources": {
     "asn": {
       "encoding": "gzip",
-      "installedBytes": 9648279,
-      "installedSha256": "81565a450281c949fc83745f5ec9cfea70b035163b1152b055645884765d153d",
+      "installedBytes": 9732632,
+      "installedSha256": "c9d3c3f57a9dc394e754094f5ff8d596857066efd4a5a862afe817bc97b98f66",
       "kind": "asn",
       "sourcePage": "https://db-ip.com/db/download/ip-to-asn-lite",
-      "sourceUrl": "https://download.db-ip.com/free/dbip-asn-lite-2026-11.mmdb.gz",
-      "storedBytes": 5237630,
-      "storedSha256": "36a8c45136877d8df48ad371de6c9c97c861dedd356277f30de730c16fc0f928",
-      "version": "2026-11"
+      "sourceUrl": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.mmdb.gz",
+      "storedBytes": 5282796,
+      "storedSha256": "40a9148609ed5ac359333ef25ded3c15d96ec81f5a54379e2b656c35f56fb83f",
+      "version": "2026-12"
     },
     "ca": {
-      "certificateRoots": 118,
-      "checksumUrl": "https://curl.se/ca/cacert-2026-11-05.pem.sha256",
+      "certificateRoots": 113,
+      "checksumUrl": "https://curl.se/ca/cacert-2026-12-03.pem.sha256",
       "encoding": "identity",
-      "installedBytes": 200116,
-      "installedSha256": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
+      "installedBytes": 189475,
+      "installedSha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
       "kind": "ca",
-      "sourceUrl": "https://curl.se/ca/cacert-2026-11-05.pem",
-      "storedBytes": 200116,
-      "storedSha256": "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285",
-      "version": "2026-11-05"
+      "sourceUrl": "https://curl.se/ca/cacert-2026-12-03.pem",
+      "storedBytes": 189475,
+      "storedSha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+      "version": "2026-12-03"
     },
     "geoip": {
       "encoding": "identity",
@@ -146,26 +146,26 @@
     },
     "geosite": {
       "encoding": "identity",
-      "installedBytes": 2412786,
-      "installedSha256": "f271ad5f9782d1674f076b3675e2e9a7128a2e91ae9111e4103d97d706a432b2",
+      "installedBytes": 2430268,
+      "installedSha256": "7147a104390904a88d0b420252174595f37939d1c6f5e0321d979c2414e839a8",
       "kind": "geosite",
       "licenseSha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "sourceCommit": "cca061b259b3da310271813086ec11da7b38ef0d",
-      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261130115121/dlc.dat",
-      "storedBytes": 2412786,
-      "storedSha256": "f271ad5f9782d1674f076b3675e2e9a7128a2e91ae9111e4103d97d706a432b2",
-      "version": "20261130115121"
+      "sourceCommit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7",
+      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261202092231/dlc.dat",
+      "storedBytes": 2430268,
+      "storedSha256": "7147a104390904a88d0b420252174595f37939d1c6f5e0321d979c2414e839a8",
+      "version": "20261202092231"
     },
     "mmdb": {
       "encoding": "gzip",
-      "installedBytes": 8515063,
-      "installedSha256": "145ce5dfb812d8de28547e6289bb5c5f8b3df2f1dea21d324d5b575e0431311f",
+      "installedBytes": 8412283,
+      "installedSha256": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
       "kind": "mmdb",
       "sourcePage": "https://db-ip.com/db/download/ip-to-country-lite",
-      "sourceUrl": "https://download.db-ip.com/free/dbip-country-lite-2026-11.mmdb.gz",
-      "storedBytes": 4205904,
-      "storedSha256": "75fe430010f6d38a8c4331c202bf0df6ce3221a6e6d823b9e5a6d951e4cf9758",
-      "version": "2026-11"
+      "sourceUrl": "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz",
+      "storedBytes": 4166653,
+      "storedSha256": "377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521",
+      "version": "2026-12"
     }
   },
   "sourceInputs": {
@@ -191,13 +191,13 @@
         "sourceUrl": "https://github.com/v2fly/geoip/archive/dcb3001639b418c8cacbfb9a8b9422db12839cb7.tar.gz"
       },
       {
-        "bytes": 355974,
-        "file": "domain-list-community-cca061b259b3da310271813086ec11da7b38ef0d.tar.gz",
+        "bytes": 357404,
+        "file": "domain-list-community-f3813aaebe12433cbbe0489cdc0fdec72e677aa7.tar.gz",
         "inputs": [],
         "kind": "geosite",
-        "sha256": "e14c5d352f4be433a09187ff43d6bfe6e702e3eeb1397025ce5dee71a36c4780",
-        "sourceCommit": "cca061b259b3da310271813086ec11da7b38ef0d",
-        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/cca061b259b3da310271813086ec11da7b38ef0d.tar.gz"
+        "sha256": "bcd4b57094b3cf5ab34b04b5fc1867a630b0851a37701e204bd72f64c7ab9ff3",
+        "sourceCommit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7",
+        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/f3813aaebe12433cbbe0489cdc0fdec72e677aa7.tar.gz"
       }
     ],
     "version": 1
