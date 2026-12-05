@@ -1,5 +1,5 @@
 {
-  "application": "0.2.18+25",
+  "application": "0.2.19+26",
   "dependencies": {
     "android": {
       "androidx.test:runner": {
@@ -128,33 +128,33 @@
     },
     "geoip": {
       "encoding": "identity",
-      "installedBytes": 23876117,
-      "installedSha256": "eedb24b3b9fcba27e06b92c0428dab90d9496083091ae4cf39e11387fd99d0e2",
+      "installedBytes": 23429025,
+      "installedSha256": "abfb82e23d03573848fd58c2504813a95ad409abec6e2b234f287a69bae54579",
       "kind": "geoip",
       "licenseSha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
       "sourceCommit": "dcb3001639b418c8cacbfb9a8b9422db12839cb7",
       "sourceInputs": [
         {
-          "description": "Supplemental text/*.txt inputs from the release 202611080027 build commit",
-          "sourceCommit": "07b6131c86aeafbc6d9742b9baa3f8d7b7c78b95"
+          "description": "Supplemental text/*.txt inputs from the release 202612050636 build commit",
+          "sourceCommit": "29cda5eb468fa4bd5b3750dccd04c2c78c26d629"
         }
       ],
-      "sourceUrl": "https://github.com/v2fly/geoip/releases/download/202611080027/geoip.dat",
-      "storedBytes": 23876117,
-      "storedSha256": "eedb24b3b9fcba27e06b92c0428dab90d9496083091ae4cf39e11387fd99d0e2",
-      "version": "202611080027"
+      "sourceUrl": "https://github.com/v2fly/geoip/releases/download/202612050636/geoip.dat",
+      "storedBytes": 23429025,
+      "storedSha256": "abfb82e23d03573848fd58c2504813a95ad409abec6e2b234f287a69bae54579",
+      "version": "202612050636"
     },
     "geosite": {
       "encoding": "identity",
-      "installedBytes": 2430795,
-      "installedSha256": "4c99ad27d1fbcdcd70b7cc820bb66823ee568aea771fae2295d8ffca3be59aa5",
+      "installedBytes": 2432421,
+      "installedSha256": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
       "kind": "geosite",
       "licenseSha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "sourceCommit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
-      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261203122625/dlc.dat",
-      "storedBytes": 2430795,
-      "storedSha256": "4c99ad27d1fbcdcd70b7cc820bb66823ee568aea771fae2295d8ffca3be59aa5",
-      "version": "20261203122625"
+      "sourceCommit": "3b638b55da25c985a89e9e00fe124030dea87eab",
+      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261205032744/dlc.dat",
+      "storedBytes": 2432421,
+      "storedSha256": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
+      "version": "20261205032744"
     },
     "mmdb": {
       "encoding": "gzip",
@@ -176,12 +176,12 @@
         "file": "geoip-dcb3001639b418c8cacbfb9a8b9422db12839cb7.tar.gz",
         "inputs": [
           {
-            "bytes": 14401774,
-            "description": "Supplemental text/*.txt inputs from the release 202611080027 build commit",
-            "file": "geoip-07b6131c86aeafbc6d9742b9baa3f8d7b7c78b95.tar.gz",
-            "sha256": "5fc7007fbfd06018f4e3c13e2f0e49352902ae5e9617334240b782759bef8e3c",
-            "sourceCommit": "07b6131c86aeafbc6d9742b9baa3f8d7b7c78b95",
-            "sourceUrl": "https://github.com/v2fly/geoip/archive/07b6131c86aeafbc6d9742b9baa3f8d7b7c78b95.tar.gz"
+            "bytes": 14280742,
+            "description": "Supplemental text/*.txt inputs from the release 202612050636 build commit",
+            "file": "geoip-29cda5eb468fa4bd5b3750dccd04c2c78c26d629.tar.gz",
+            "sha256": "d2e9ebecb6a508564e6228c14206b80b1b9955aea01ddc21bbe4d0cdf416d95c",
+            "sourceCommit": "29cda5eb468fa4bd5b3750dccd04c2c78c26d629",
+            "sourceUrl": "https://github.com/v2fly/geoip/archive/29cda5eb468fa4bd5b3750dccd04c2c78c26d629.tar.gz"
           }
         ],
         "kind": "geoip",
@@ -191,13 +191,13 @@
         "sourceUrl": "https://github.com/v2fly/geoip/archive/dcb3001639b418c8cacbfb9a8b9422db12839cb7.tar.gz"
       },
       {
-        "bytes": 357448,
-        "file": "domain-list-community-dbc72aba07463d0fa61f5767079969983d7cd80f.tar.gz",
+        "bytes": 357562,
+        "file": "domain-list-community-3b638b55da25c985a89e9e00fe124030dea87eab.tar.gz",
         "inputs": [],
         "kind": "geosite",
-        "sha256": "5261ffb39cad4873007c8b2c8432a177e1558b34df008c66456e8db605cb8e94",
-        "sourceCommit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
-        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/dbc72aba07463d0fa61f5767079969983d7cd80f.tar.gz"
+        "sha256": "80d4c275e3cd94d33492e117113ce1d1d17b1adb801e7b6b40ed867e7f8d7b4c",
+        "sourceCommit": "3b638b55da25c985a89e9e00fe124030dea87eab",
+        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/3b638b55da25c985a89e9e00fe124030dea87eab.tar.gz"
       }
     ],
     "version": 1
