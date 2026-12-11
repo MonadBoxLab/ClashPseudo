@@ -1,5 +1,5 @@
 {
-  "application": "0.2.19+26",
+  "application": "0.2.20+27",
   "dependencies": {
     "android": {
       "androidx.test:runner": {
@@ -29,7 +29,7 @@
         "selected": "v0.61.1-0.20260727080200-2548683b76f4"
       },
       "github.com/metacubex/sing-tun": {
-        "selected": "v0.4.29"
+        "selected": "v0.4.30"
       },
       "github.com/metacubex/tls": {
         "selected": "v0.1.9"
@@ -50,7 +50,7 @@
         "selected": "v0.0.0-20260823151212-3075585bcbeb"
       },
       "golang.org/x/net": {
-        "selected": "v0.63.0"
+        "selected": "v0.65.0"
       },
       "golang.org/x/sys": {
         "selected": "v0.49.0"
@@ -67,7 +67,7 @@
         "selected": "6.0.0"
       },
       "flutter_svg": {
-        "selected": "2.5.1"
+        "selected": "2.6.0"
       },
       "intl": {
         "selected": "0.20.3"
@@ -146,15 +146,15 @@
     },
     "geosite": {
       "encoding": "identity",
-      "installedBytes": 2432421,
-      "installedSha256": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
+      "installedBytes": 2433644,
+      "installedSha256": "acd4b662cda2127a2053473461a81cdc5c0ab0e3e1bfdb131707b2b08fb458fd",
       "kind": "geosite",
       "licenseSha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "sourceCommit": "3b638b55da25c985a89e9e00fe124030dea87eab",
-      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261205032744/dlc.dat",
-      "storedBytes": 2432421,
-      "storedSha256": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
-      "version": "20261205032744"
+      "sourceCommit": "af726614e140010acaafbc8f2c26899ba048de1e",
+      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261210040053/dlc.dat",
+      "storedBytes": 2433644,
+      "storedSha256": "acd4b662cda2127a2053473461a81cdc5c0ab0e3e1bfdb131707b2b08fb458fd",
+      "version": "20261210040053"
     },
     "mmdb": {
       "encoding": "gzip",
@@ -191,13 +191,13 @@
         "sourceUrl": "https://github.com/v2fly/geoip/archive/dcb3001639b418c8cacbfb9a8b9422db12839cb7.tar.gz"
       },
       {
-        "bytes": 357562,
-        "file": "domain-list-community-3b638b55da25c985a89e9e00fe124030dea87eab.tar.gz",
+        "bytes": 357838,
+        "file": "domain-list-community-af726614e140010acaafbc8f2c26899ba048de1e.tar.gz",
         "inputs": [],
         "kind": "geosite",
-        "sha256": "80d4c275e3cd94d33492e117113ce1d1d17b1adb801e7b6b40ed867e7f8d7b4c",
-        "sourceCommit": "3b638b55da25c985a89e9e00fe124030dea87eab",
-        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/3b638b55da25c985a89e9e00fe124030dea87eab.tar.gz"
+        "sha256": "742474256fe9cac08da90d35c2a6a54b65f5ef8fb3eb7f7a80c2ee2f765c407d",
+        "sourceCommit": "af726614e140010acaafbc8f2c26899ba048de1e",
+        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/af726614e140010acaafbc8f2c26899ba048de1e.tar.gz"
       }
     ],
     "version": 1

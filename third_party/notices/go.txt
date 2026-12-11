@@ -7528,11 +7528,11 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 
 
 ========================================================================
-github.com/metacubex/sing-tun v0.4.29
-https://pkg.go.dev/github.com/metacubex/sing-tun@v0.4.29
-模块 Sum：h1:KIULEuW0iFXxLegOgrW8orq5Sx4TCBBhwo6j8+CIFBs=
+github.com/metacubex/sing-tun v0.4.30
+https://pkg.go.dev/github.com/metacubex/sing-tun@v0.4.30
+模块 Sum：h1:I2uduvwspsREhnEJ3PAOZKE/tIYgwy2TN/ipPWTBjNA=
 GoModSum：h1:eCWMOzQLc804EJBORaOxUOHzqTjb8qbCnO2tbsQF1vA=
-模块 zip SHA-256：c1eba366feaf7bb19049ccaa2e517e8649df69844f29c0d40c7da93fcd17cb7c
+模块 zip SHA-256：3640c2fef73da1183139380e671aa26cbc88bf3acdfce1cb851201b05ac0eb6d
 
 --- LICENSE | SHA-256 2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd ---
 Copyright (C) 2022 by nekohasekai <contact-sagernet@sekai.icu>
@@ -13275,11 +13275,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-golang.org/x/crypto v0.59.0
-https://pkg.go.dev/golang.org/x/crypto@v0.59.0
-模块 Sum：h1:xS2jhqYbzNrpvkWP2YTDf4TJwBy3ykR03i8vFDxEc7c=
-GoModSum：h1:veDyUwATGs3c+vN3VfTbzViMGXeTBk3WyhBOkn+F/4U=
-模块 zip SHA-256：b5cff645013a39d6b3348dce3c53eb452de71309f9a6831c5b12b3f8d6caf1d2
+golang.org/x/crypto v0.61.0
+https://pkg.go.dev/golang.org/x/crypto@v0.61.0
+模块 Sum：h1:+NM0C+V6ik1W6g+IfnOCluS/oMe9xRcsUPWL5QRmLqU=
+GoModSum：h1:TGXmdml0XUWQoOrnHpTCpkjJrNiVRC+uPNmK7V7E5Zs=
+模块 zip SHA-256：65d1f92aa6115ad9e15e0e636e2ab81ec10e3975a91c648a42b63183cc2c0bc0
 
 --- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
 Copyright 2009 The Go Authors.
@@ -13391,11 +13391,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-golang.org/x/net v0.63.0
-https://pkg.go.dev/golang.org/x/net@v0.63.0
-模块 Sum：h1:HCoTmNh9EpD1PpK8gBNFY4gcTY4N+KQEO8ylfIKqFJ0=
-GoModSum：h1:15JLg3IX1bLjHK264EZQEbIpTiR/KVLuo9CTRWd0pig=
-模块 zip SHA-256：e155ed7fbcd5c8b799daca68c0a7bdf31eb793bda052eda207d1faf25863fffc
+golang.org/x/net v0.65.0
+https://pkg.go.dev/golang.org/x/net@v0.65.0
+模块 Sum：h1:NiZK95UyWpPSIeZVsl5H2z+a8qIkbdgqW0FklA2Bpmw=
+GoModSum：h1:ZX1VKpGHFtZWlJzoohc4zR6CQMLvEsAdDFWxAOLWRwQ=
+模块 zip SHA-256：b3aebf558583782a18b000993e0c0c0322fd011db5170718cc4650a4c4dab36b
 
 --- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
 Copyright 2009 The Go Authors.
@@ -13548,11 +13548,11 @@ shall terminate as of the date such litigation is filed.
 // Copyright 2019 The Go Authors. All rights reserved.
 
 ========================================================================
-golang.org/x/sys v0.50.0
-https://pkg.go.dev/golang.org/x/sys@v0.50.0
-模块 Sum：h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
+golang.org/x/sys v0.51.0
+https://pkg.go.dev/golang.org/x/sys@v0.51.0
+模块 Sum：h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
 GoModSum：h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
-模块 zip SHA-256：b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6
+模块 zip SHA-256：10f9cb628114e11cc863455fadc93013e1b666dc99267c37eb9125dabab4b02c
 
 --- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
 Copyright 2009 The Go Authors.
@@ -13632,11 +13632,11 @@ shall terminate as of the date such litigation is filed.
 // Copyright 2026 The Go Authors. All rights reserved.
 
 ========================================================================
-golang.org/x/term v0.48.0
-https://pkg.go.dev/golang.org/x/term@v0.48.0
-模块 Sum：h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk=
-GoModSum：h1:BRDLHCZr2SUjIeBHHpRyQeC9xzSAVbzY2rvKgafnHf4=
-模块 zip SHA-256：3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7
+golang.org/x/term v0.49.0
+https://pkg.go.dev/golang.org/x/term@v0.49.0
+模块 Sum：h1:oW3KVlANijdXEC55bgoaNdUeP5RwPj3Wlfc+I41q3+U=
+GoModSum：h1:98Ti7e/jKtf56IfbLHjzwo63eyvRZGwnEtVJcqzstEM=
+模块 zip SHA-256：e0fc940cf8fa0aeceb8badbdc36631aa16d62abe5f9f84de31b795236321dfa6
 
 --- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
 Copyright 2009 The Go Authors.
@@ -13700,11 +13700,11 @@ shall terminate as of the date such litigation is filed.
 // Copyright 2021 The Go Authors. All rights reserved.
 
 ========================================================================
-golang.org/x/text v0.44.0
-https://pkg.go.dev/golang.org/x/text@v0.44.0
-模块 Sum：h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-GoModSum：h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
-模块 zip SHA-256：e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202
+golang.org/x/text v0.45.0
+https://pkg.go.dev/golang.org/x/text@v0.45.0
+模块 Sum：h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+GoModSum：h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
+模块 zip SHA-256：548fc71c2caac7220b40ec9df5dd11f66f75879f9e27e674804825fb008521a0
 
 --- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
 Copyright 2009 The Go Authors.
