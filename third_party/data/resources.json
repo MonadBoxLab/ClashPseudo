@@ -1,5 +1,5 @@
 {
-  "application": "0.2.20+27",
+  "application": "0.2.21+28",
   "dependencies": {
     "android": {
       "androidx.test:runner": {
@@ -23,7 +23,7 @@
         "selected": "v0.0.0-20260922041103-e2cbcd6e7400"
       },
       "github.com/metacubex/mihomo": {
-        "selected": "v1.19.34"
+        "selected": "v1.19.35"
       },
       "github.com/metacubex/quic-go": {
         "selected": "v0.61.1-0.20260727080200-2548683b76f4"
@@ -146,15 +146,15 @@
     },
     "geosite": {
       "encoding": "identity",
-      "installedBytes": 2433644,
-      "installedSha256": "acd4b662cda2127a2053473461a81cdc5c0ab0e3e1bfdb131707b2b08fb458fd",
+      "installedBytes": 2434830,
+      "installedSha256": "a6b121268a005db7e80bb287c0764a71e4218890c281f211ba6d9a7d27131f3d",
       "kind": "geosite",
       "licenseSha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "sourceCommit": "af726614e140010acaafbc8f2c26899ba048de1e",
-      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261210040053/dlc.dat",
-      "storedBytes": 2433644,
-      "storedSha256": "acd4b662cda2127a2053473461a81cdc5c0ab0e3e1bfdb131707b2b08fb458fd",
-      "version": "20261210040053"
+      "sourceCommit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
+      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261212083538/dlc.dat",
+      "storedBytes": 2434830,
+      "storedSha256": "a6b121268a005db7e80bb287c0764a71e4218890c281f211ba6d9a7d27131f3d",
+      "version": "20261212083538"
     },
     "mmdb": {
       "encoding": "gzip",
@@ -191,13 +191,13 @@
         "sourceUrl": "https://github.com/v2fly/geoip/archive/dcb3001639b418c8cacbfb9a8b9422db12839cb7.tar.gz"
       },
       {
-        "bytes": 357838,
-        "file": "domain-list-community-af726614e140010acaafbc8f2c26899ba048de1e.tar.gz",
+        "bytes": 357891,
+        "file": "domain-list-community-51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c.tar.gz",
         "inputs": [],
         "kind": "geosite",
-        "sha256": "742474256fe9cac08da90d35c2a6a54b65f5ef8fb3eb7f7a80c2ee2f765c407d",
-        "sourceCommit": "af726614e140010acaafbc8f2c26899ba048de1e",
-        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/af726614e140010acaafbc8f2c26899ba048de1e.tar.gz"
+        "sha256": "8343ca6ca1d96d4d8feedb23047b7a0bc737f729f6ace93db50373b49505bc68",
+        "sourceCommit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
+        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c.tar.gz"
       }
     ],
     "version": 1

@@ -798,11 +798,11 @@ permanent authorization for you to choose that version for the
 Library.
 
 ========================================================================
-github.com/enfein/mieru/v3 v3.39.0
-https://pkg.go.dev/github.com/enfein/mieru/v3@v3.39.0
-模块 Sum：h1:22WJN9i7I4FrY1cTAVp5KfKOFm4sWrXVOXhqf5fkdr8=
+github.com/enfein/mieru/v3 v3.40.0
+https://pkg.go.dev/github.com/enfein/mieru/v3@v3.40.0
+模块 Sum：h1:J4M+g7YWi4eU2rYKPvEE3IdY8VB8Kw4xuybLCf+h6PU=
 GoModSum：h1:zJBUCsi5rxyvHM8fjFf+GLaEl4OEjjBXr1s5F6Qd3hM=
-模块 zip SHA-256：6c3d57c3194242baf3ee3378fe550a3629e0caeec3aa3e257dff8bac15adc0bc
+模块 zip SHA-256：f5c1b31d4ee7d71cb0d86debd0380d351e77b5e215acfff08991c682e94d6de8
 
 --- LICENSE | SHA-256 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986 ---
                     GNU GENERAL PUBLIC LICENSE
@@ -5204,11 +5204,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-github.com/metacubex/mihomo v1.19.34
-https://pkg.go.dev/github.com/metacubex/mihomo@v1.19.34
-模块 Sum：h1:+nkzw4xRehvk2ldLHMelXszd0ES1ysE/ArL92KPfQno=
-GoModSum：h1:Hlv3FJhuInvgHLuaSRkBpn5+at5eFS5QlybKlZ5RJP4=
-模块 zip SHA-256：4db7532b3338a4c1a249a24f3b456a6374b05fac158b6997dd5364c27afc9dca
+github.com/metacubex/mihomo v1.19.35
+https://pkg.go.dev/github.com/metacubex/mihomo@v1.19.35
+模块 Sum：h1:rXnZaSUqbnq4DJ30zrYkatcN+y25HvyuRJJHy/OJKU0=
+GoModSum：h1:B7or9q8LTWmJOzSKeThOWFKMVIyzaSYP7vSFAD+llPw=
+模块 zip SHA-256：1a131d6580b0346aea793843bae68cd8a75fc9e50883c2cb13cc3eb1874cc9ca
 
 --- LICENSE | SHA-256 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986 ---
                     GNU GENERAL PUBLIC LICENSE
@@ -7484,9 +7484,11 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 
 
 ========================================================================
-github.com/metacubex/sing-shadowsocks v0.2.13
-https://pkg.go.dev/github.com/metacubex/sing-shadowsocks@v0.2.13
-
+github.com/metacubex/sing-shadowsocks v0.2.14
+https://pkg.go.dev/github.com/metacubex/sing-shadowsocks@v0.2.14
+模块 Sum：h1:P9HUtAPRVa24sB0dHwwTUkaEu5V0A8FGXJ35zdNAbN4=
+GoModSum：h1:kUDOwF06u5/zSkwPQa0BSdYLa1a7XtGVFik1/VSTkN0=
+模块 zip SHA-256：e666f2693a7b947d8884517eeda5fcce0fbbfb78148e7f2ad9afea7c6b29fd5a
 
 --- LICENSE | SHA-256 2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd ---
 Copyright (C) 2022 by nekohasekai <contact-sagernet@sekai.icu>
@@ -7503,8 +7505,6 @@ GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License
 along with this program. If not, see <http://www.gnu.org/licenses/>.
-
-
 ========================================================================
 github.com/metacubex/sing-shadowsocks2 v0.2.8
 https://pkg.go.dev/github.com/metacubex/sing-shadowsocks2@v0.2.8
@@ -8677,9 +8677,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 // Copyright 2025 The Go Authors. All rights reserved.
 
 ========================================================================
-github.com/metacubex/wazero v0.0.0-20260628025728-9ae6bdcf2a7d
-https://pkg.go.dev/github.com/metacubex/wazero@v0.0.0-20260628025728-9ae6bdcf2a7d
-
+github.com/metacubex/wazero v0.0.0-20261211153333-8380624ed325
+https://pkg.go.dev/github.com/metacubex/wazero@v0.0.0-20261211153333-8380624ed325
+模块 Sum：h1:Jgue7kjyWe9fUJEppbfGsTv7CbSUzsYz668wu0Y1y4o=
+GoModSum：h1:p48xp436h1oGfoXuEnVONeDhTW+E2UpY94GAVxA62oI=
+模块 zip SHA-256：34d10d2be6bad7eb37f66ea06eb7b6479fe72dd61d4510dd925dde5b01c13e86
 
 --- LICENSE | SHA-256 c46f033d017a5af71a1de0105ec56c41bd47f81a0bbdf779fffe316336dc7c1f ---
                                  Apache License
@@ -8885,12 +8887,9 @@ https://pkg.go.dev/github.com/metacubex/wazero@v0.0.0-20260628025728-9ae6bdcf2a7
    limitations under the License.
 
 
-
 --- NOTICE | SHA-256 e6f0c5c151a3ff1eba8f5930a31ec084ca6d7adda43c8675ab81f7d36af50b4f ---
 wazero
 Copyright 2020-2023 wazero authors
-
-
 
 ========================================================================
 github.com/metacubex/wireguard-go v0.0.0-20250820062549-a6cecdd7f57f
