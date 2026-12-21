@@ -1,5 +1,5 @@
 {
-  "application": "0.2.24+31",
+  "application": "0.2.25+32",
   "dependencies": {
     "android": {
       "androidx.test:runner": {
@@ -146,15 +146,15 @@
     },
     "geosite": {
       "encoding": "identity",
-      "installedBytes": 2451181,
-      "installedSha256": "422712ea16b3ea2229601edfa58d3f00a2866960e5a9e5132477a22442be03fa",
+      "installedBytes": 2454500,
+      "installedSha256": "618b981e18d85caeeadc52c2d85b1bfc52af34698859807c122baa38719db520",
       "kind": "geosite",
       "licenseSha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "sourceCommit": "eed93f0164d3309ec4e987dbac484223820e1b14",
-      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261219053929/dlc.dat",
-      "storedBytes": 2451181,
-      "storedSha256": "422712ea16b3ea2229601edfa58d3f00a2866960e5a9e5132477a22442be03fa",
-      "version": "20261219053929"
+      "sourceCommit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261221094014/dlc.dat",
+      "storedBytes": 2454500,
+      "storedSha256": "618b981e18d85caeeadc52c2d85b1bfc52af34698859807c122baa38719db520",
+      "version": "20261221094014"
     },
     "mmdb": {
       "encoding": "gzip",
@@ -191,13 +191,13 @@
         "sourceUrl": "https://github.com/v2fly/geoip/archive/dcb3001639b418c8cacbfb9a8b9422db12839cb7.tar.gz"
       },
       {
-        "bytes": 358286,
-        "file": "domain-list-community-eed93f0164d3309ec4e987dbac484223820e1b14.tar.gz",
+        "bytes": 358796,
+        "file": "domain-list-community-e94a158378ed32c15e3870bdee757fbfb4f4a62b.tar.gz",
         "inputs": [],
         "kind": "geosite",
-        "sha256": "6dc381d26bbd43ec68af042d0b8e599032ae855c0b5ee0d99f337cb86db3e565",
-        "sourceCommit": "eed93f0164d3309ec4e987dbac484223820e1b14",
-        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/eed93f0164d3309ec4e987dbac484223820e1b14.tar.gz"
+        "sha256": "94c6cb23a7e02a3c5fbefc076d4175afcdc67f5ac97c060caea74b33cece898c",
+        "sourceCommit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/e94a158378ed32c15e3870bdee757fbfb4f4a62b.tar.gz"
       }
     ],
     "version": 1
