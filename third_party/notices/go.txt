@@ -798,11 +798,11 @@ permanent authorization for you to choose that version for the
 Library.
 
 ========================================================================
-github.com/enfein/mieru/v3 v3.40.0
-https://pkg.go.dev/github.com/enfein/mieru/v3@v3.40.0
-模块 Sum：h1:J4M+g7YWi4eU2rYKPvEE3IdY8VB8Kw4xuybLCf+h6PU=
+github.com/enfein/mieru/v3 v3.41.0
+https://pkg.go.dev/github.com/enfein/mieru/v3@v3.41.0
+模块 Sum：h1:B3+ZC2Hy0MoUmBvHlXOHz6REkYMRrYxEahaMg1nYhVY=
 GoModSum：h1:zJBUCsi5rxyvHM8fjFf+GLaEl4OEjjBXr1s5F6Qd3hM=
-模块 zip SHA-256：f5c1b31d4ee7d71cb0d86debd0380d351e77b5e215acfff08991c682e94d6de8
+模块 zip SHA-256：4530d3f3ee9fda7b16c639bb246482db1ba80cca8adefa044264aa4a4c2ccb89
 
 --- LICENSE | SHA-256 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986 ---
                     GNU GENERAL PUBLIC LICENSE
@@ -5204,11 +5204,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-github.com/metacubex/mihomo v1.19.35
-https://pkg.go.dev/github.com/metacubex/mihomo@v1.19.35
-模块 Sum：h1:rXnZaSUqbnq4DJ30zrYkatcN+y25HvyuRJJHy/OJKU0=
-GoModSum：h1:B7or9q8LTWmJOzSKeThOWFKMVIyzaSYP7vSFAD+llPw=
-模块 zip SHA-256：1a131d6580b0346aea793843bae68cd8a75fc9e50883c2cb13cc3eb1874cc9ca
+github.com/metacubex/mihomo v1.19.36
+https://pkg.go.dev/github.com/metacubex/mihomo@v1.19.36
+模块 Sum：h1:5HTrhw5wjyQJP2QHD/e2lM1KfPJjlOnXpr3sbbjLDxU=
+GoModSum：h1:8+3JZN20UyjjkKsU8/1eAPiz5zlfVxBWhfnmllE20Ac=
+模块 zip SHA-256：c7ed4e2c6f0d71386a179a83b497b32feb7dd5dfad6363b85cee191e96499d5d
 
 --- LICENSE | SHA-256 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986 ---
                     GNU GENERAL PUBLIC LICENSE
@@ -6332,6 +6332,132 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
+github.com/metacubex/naiveproxy-go v0.0.0-20261223031852-b6ff08cb6b1f
+https://pkg.go.dev/github.com/metacubex/naiveproxy-go@v0.0.0-20261223031852-b6ff08cb6b1f
+模块 Sum：h1:fXUh1r7F5fVrORUSgWqytHOOowb4viQbTGAdvmtRyM8=
+GoModSum：h1:2zJc8nPwEa50/Lt2bGH0lYsdpxW6GrfirDq8dqk4wrQ=
+模块 zip SHA-256：8ee56862fc1353636d1fad98c8a2bfe8465b941469eda26dcd4294b8643e49c4
+
+--- LICENSE | SHA-256 845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308 ---
+// Copyright 2015 The Chromium Authors. All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are
+// met:
+//
+//    * Redistributions of source code must retain the above copyright
+// notice, this list of conditions and the following disclaimer.
+//    * Redistributions in binary form must reproduce the above
+// copyright notice, this list of conditions and the following disclaimer
+// in the documentation and/or other materials provided with the
+// distribution.
+//    * Neither the name of Google Inc. nor the names of its
+// contributors may be used to endorse or promote products derived from
+// this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+--- 源码版权行 | SHA-256 13cd9ab47ad39943a289783d518896a367e2010dd62f9cdccff7f3c7ffa0f37a ---
+ * Portions created by the Initial Developer are Copyright (C) 1998
+// Copyright (C) 1995-2019 Mark Adler
+// Copyright (C) 1995-2022 Mark Adler
+// Copyright (C) 1995-2026 Jean-loup Gailly, Mark Adler
+// Copyright (C) 1995-2026 Mark Adler
+// Copyright (C) 1999-2015, International Business Machines Corporation and others.
+// Copyright (C) 2017 ARM, Inc.
+// Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved.
+// Copyright (c) 2005, 2006 Nick Galbreath. See licenses/modp_b64.txt.
+// Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
+// Copyright (c) 2012 The Chromium Authors. All rights reserved.
+// Copyright (c) 2013 The Chromium Authors. All rights reserved.
+// Copyright (c) 2015 The Chromium Authors. All rights reserved.
+// Copyright (c) 2016 The Chromium Authors. All rights reserved.
+// Copyright (c) 2017 The Chromium Authors. All rights reserved.
+// Copyright (c) 2018 The Chromium Authors. All rights reserved.
+// Copyright (c) 2019 The Chromium Authors. All rights reserved.
+// Copyright (c) 2020 The Chromium Authors. All rights reserved.
+// Copyright (c) 2021 The Chromium Authors. All rights reserved.
+// Copyright (c) 2024 The Chromium Authors. All rights reserved.
+// Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+// Copyright (c) Yann Collet - Meta Platforms, Inc
+// Copyright 1995-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 1999-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2000-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2001-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2002-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2005 Nokia. All rights reserved.
+// Copyright 2005-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2006-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2009 The Chromium Authors
+// Copyright 2010 The Chromium Authors
+// Copyright 2011 The Chromium Authors
+// Copyright 2011-2016 The OpenSSL Project Authors. All Rights Reserved.
+// Copyright 2012 The Chromium Authors
+// Copyright 2013 Google Inc. All Rights Reserved.
+// Copyright 2013 The Chromium Authors
+// Copyright 2013 The Chromium Authors. All rights reserved.
+// Copyright 2014 The BoringSSL Authors
+// Copyright 2014 The BoringSSL Authors. See licenses/boringssl.txt.
+// Copyright 2014 The Chromium Authors
+// Copyright 2014 The Chromium Authors. All rights reserved.
+// Copyright 2015 The BoringSSL Authors
+// Copyright 2015 The Chromium Authors
+// Copyright 2016 Google Inc. All Rights Reserved.
+// Copyright 2016 The BoringSSL Authors
+// Copyright 2016 The Chromium Authors
+// Copyright 2016 The Chromium Authors. All rights reserved.
+// Copyright 2017 The Abseil Authors.
+// Copyright 2017 The BoringSSL Authors
+// Copyright 2017 The Chromium Authors
+// Copyright 2017-2018 The Abseil Authors.
+// Copyright 2017-2018 The Abseil Authors. See licenses/abseil.txt.
+// Copyright 2018 The Abseil Authors.
+// Copyright 2018 The BoringSSL Authors
+// Copyright 2018 The Chromium Authors
+// Copyright 2018 The Chromium Authors. All rights reserved.
+// Copyright 2018 klzgrad <kizdiv@gmail.com>. All rights reserved.
+// Copyright 2019 The Chromium Authors
+// Copyright 2019 The Chromium Authors. All rights reserved.
+// Copyright 2020 The Abseil Authors.
+// Copyright 2020 The BoringSSL Authors
+// Copyright 2020 The Chromium Authors
+// Copyright 2020 The Chromium Authors. All rights reserved.
+// Copyright 2020 klzgrad <kizdiv@gmail.com>. All rights reserved.
+// Copyright 2021 The Chromium Authors
+// Copyright 2022 The BoringSSL Authors
+// Copyright 2022 The Chromium Authors
+// Copyright 2023 The BoringSSL Authors
+// Copyright 2023 The Chromium Authors
+// Copyright 2023 klzgrad <kizdiv@gmail.com>. All rights reserved.
+// Copyright 2024 The Chromium Authors
+// Copyright 2024 klzgrad <kizdiv@gmail.com>. All rights reserved.
+// Copyright 2025 Google Inc. All Rights Reserved.
+// Copyright 2025 The Abseil Authors. See licenses/abseil.txt.
+// Copyright 2025 The BoringSSL Authors
+// Copyright 2025 The Chromium Authors
+// Copyright 2025 The Chromium Authors. All rights reserved.
+// Copyright 2025 klzgrad <kizdiv@gmail.com>. All rights reserved.
+// Copyright 2026 The Chromium Authors
+// Copyright The BoringSSL Authors
+// Copyright The BoringSSL Authors. See licenses/boringssl.txt.
+// Copyright The Chromium Authors
+// Copyright The Chromium Authors and The BoringSSL Authors. See licenses/boringssl.txt.
+// Copyright The Chromium Authors. All rights reserved.
+// Copyright The Chromium Authors. See licenses/quiche.txt.
+// © 2016 and later: Unicode, Inc. and others.
+
+========================================================================
 github.com/metacubex/nftables v0.0.0-20260426003805-208c2c1ba2cb
 https://pkg.go.dev/github.com/metacubex/nftables@v0.0.0-20260426003805-208c2c1ba2cb
 
@@ -7368,9 +7494,11 @@ POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-github.com/metacubex/sevenzip v1.6.4
-https://pkg.go.dev/github.com/metacubex/sevenzip@v1.6.4
-
+github.com/metacubex/sevenzip v1.6.6-alpha.1
+https://pkg.go.dev/github.com/metacubex/sevenzip@v1.6.6-alpha.1
+模块 Sum：h1:xEmbVEH6xkTDmxluj9E164xT7SW+21rr1xaS3yegcYE=
+GoModSum：h1:IDO7fYKZ7B64qSacClKN90H5NYkJP2MmTDqahOmukqg=
+模块 zip SHA-256：b4181d2785071ff73bd9a1a1a588c465b3d9cc8f034490a126133b205c7a70b9
 
 --- LICENSE | SHA-256 4135898ee98985c6084e6d8304930b010dec1b395083074ae455ae20ca207d9a ---
 BSD 3-Clause License
@@ -7404,13 +7532,16 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
+--- 源码版权行 | SHA-256 caf8556179d1b88a4eb8c0833e45189eb8e49d55ba8eeaeed472508a96a2bc65 ---
+// Copyright 2013 tsuru authors. All rights reserved.
+// Copyright © 2014 Steve Francia <spf@spf13.com>.
 
 ========================================================================
-github.com/metacubex/sing v0.5.9
-https://pkg.go.dev/github.com/metacubex/sing@v0.5.9
-模块 Sum：h1:R4JVFIHnkbRsvvrZs/sYAdoZ9K/P6DqlD8ZoSQAejFs=
+github.com/metacubex/sing v0.5.11
+https://pkg.go.dev/github.com/metacubex/sing@v0.5.11
+模块 Sum：h1:V+vCoZprTG1nUN++2g+ES2nJz3SjsQWmhiOkxkqwoik=
 GoModSum：h1:ynXUNwUt4dfOFO805EWzw3ORmNWXoexziwn5XYCfsq8=
-模块 zip SHA-256：e7d99d58d46fa708339d8203143e92ca6d494d36cf413b3d2e2bbef5722b2897
+模块 zip SHA-256：3fe544a7fe5c1939a9cc37a069e0943893d0cb473868a59cc10a7d93c693ec31
 
 --- LICENSE | SHA-256 2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd ---
 Copyright (C) 2022 by nekohasekai <contact-sagernet@sekai.icu>
@@ -7440,9 +7571,11 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 // Copyright 2023 The Go Authors. All rights reserved.
 
 ========================================================================
-github.com/metacubex/sing-mux v0.3.12
-https://pkg.go.dev/github.com/metacubex/sing-mux@v0.3.12
-
+github.com/metacubex/sing-mux v0.3.14
+https://pkg.go.dev/github.com/metacubex/sing-mux@v0.3.14
+模块 Sum：h1:9zVoa7TtpwUwi5Jm5f4hYpXSWP2au+om/nb9Z047TJs=
+GoModSum：h1:OYdsZbnQ/ctb7t1Q7+Cx40gZGZ8Ij2ZoHeQO6oJV7SA=
+模块 zip SHA-256：d132078dbe6c8d6423dfc510e8f88005ee3cc4e86317e58fb423acda6c08e035
 
 --- LICENSE | SHA-256 2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd ---
 Copyright (C) 2022 by nekohasekai <contact-sagernet@sekai.icu>
@@ -7460,6 +7593,13 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program. If not, see <http://www.gnu.org/licenses/>.
 
+--- 源码版权行 | SHA-256 74616091f93ac42c62d55bb9db3eac853aa3400c99502cf8e7d25ab797562588 ---
+// Copyright 2014 The Go Authors. All rights reserved.
+// Copyright 2015 The Go Authors. All rights reserved.
+// Copyright 2016 The Go Authors. All rights reserved.
+// Copyright 2021 The Go Authors. All rights reserved.
+// Copyright 2023 The Go Authors. All rights reserved.
+// Copyright 2024 The Go Authors. All rights reserved.
 
 ========================================================================
 github.com/metacubex/sing-quic v0.0.0-20260904234848-1c242664697a
@@ -8299,9 +8439,11 @@ SOFTWARE.
 
 
 ========================================================================
-github.com/metacubex/ssh v0.1.0
-https://pkg.go.dev/github.com/metacubex/ssh@v0.1.0
-
+github.com/metacubex/ssh v0.1.1
+https://pkg.go.dev/github.com/metacubex/ssh@v0.1.1
+模块 Sum：h1:G/GI1Fzybs97LP2KIn8NOpxLvLgAJ/FnUiyHWdSILRw=
+GoModSum：h1:NUtl0d+/f2cG9ECEpMM8iCVOpmggQlC13oLeDUONDlU=
+模块 zip SHA-256：e2fb56ad6d78f9fbe34efe51a0e4f0914746817c46644b49ef775cd1e4e93356
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -8332,6 +8474,21 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+--- 源码版权行 | SHA-256 1fca14a6f2ab315007cffa7c4bfb0300ed1a18bc77e6cc2c80d7996e7a9a7105 ---
+// Copyright 2011 The Go Authors. All rights reserved.
+// Copyright 2012 The Go Authors. All rights reserved.
+// Copyright 2013 The Go Authors. All rights reserved.
+// Copyright 2014 The Go Authors. All rights reserved.
+// Copyright 2015 The Go Authors. All rights reserved.
+// Copyright 2016 The Go Authors. All rights reserved.
+// Copyright 2017 The Go Authors. All rights reserved.
+// Copyright 2018 The Go Authors. All rights reserved.
+// Copyright 2019 The Go Authors. All rights reserved.
+// Copyright 2021 The Go Authors. All rights reserved.
+// Copyright 2023 The Go Authors. All rights reserved.
+// Copyright 2024 The Go Authors. All rights reserved.
+// Copyright 2025 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
 
 ========================================================================
 github.com/metacubex/tailscale v0.0.0-20260821153257-ff0ecd818181
@@ -8508,11 +8665,11 @@ SOFTWARE.
 
 
 ========================================================================
-github.com/metacubex/tfo-go v0.0.0-20261026151606-08d83ec08c84
-https://pkg.go.dev/github.com/metacubex/tfo-go@v0.0.0-20261026151606-08d83ec08c84
-模块 Sum：h1:mWjqcMU28lJ1+J9lkk/INJ1TIJbYvtarrsYiLlmEo48=
+github.com/metacubex/tfo-go v0.0.0-20261223020103-e3b22b78be54
+https://pkg.go.dev/github.com/metacubex/tfo-go@v0.0.0-20261223020103-e3b22b78be54
+模块 Sum：h1:q2YKMXxFNHbdlhKW1M53j/YOcDqIkzgKjNco41gtKco=
 GoModSum：h1:l9oLnLoEXyGZ5RVLsh7QCC5XsouTUyKk4F2nLm2DHLw=
-模块 zip SHA-256：bfa3e8fb7854dad4d1f9f0edfe1a38e0a073273e08a5cd801178b908ffce3482
+模块 zip SHA-256：3c7b04a214d86ed0fcfaa27af1b248536aa2aa14096b57e846b889e3465d8eea
 
 --- LICENSE | SHA-256 092daaeb0ef37d1e9870febdaa8e2e19f263128bf4351f811bd5181d0f4a1081 ---
 MIT License
@@ -8677,11 +8834,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 // Copyright 2025 The Go Authors. All rights reserved.
 
 ========================================================================
-github.com/metacubex/wazero v0.0.0-20261211153333-8380624ed325
-https://pkg.go.dev/github.com/metacubex/wazero@v0.0.0-20261211153333-8380624ed325
-模块 Sum：h1:Jgue7kjyWe9fUJEppbfGsTv7CbSUzsYz668wu0Y1y4o=
+github.com/metacubex/wazero v0.0.0-20261217195645-b15c98c172b5
+https://pkg.go.dev/github.com/metacubex/wazero@v0.0.0-20261217195645-b15c98c172b5
+模块 Sum：h1:I4/otI8AVFnIMYs/dWV5DM/unzgPLWavCTpmoJyH0WQ=
 GoModSum：h1:p48xp436h1oGfoXuEnVONeDhTW+E2UpY94GAVxA62oI=
-模块 zip SHA-256：34d10d2be6bad7eb37f66ea06eb7b6479fe72dd61d4510dd925dde5b01c13e86
+模块 zip SHA-256：e665c45ba09d4471c5aa053c31b99e1391fdf48475f39bf1ef6f9347b12ac248
 
 --- LICENSE | SHA-256 c46f033d017a5af71a1de0105ec56c41bd47f81a0bbdf779fffe316336dc7c1f ---
                                  Apache License
@@ -9887,9 +10044,11 @@ PERFORMANCE OF THIS SOFTWARE.
 // Copyright 2011 Evan Shaw. All rights reserved.
 
 ========================================================================
-github.com/pierrec/lz4/v4 v4.1.27
-https://pkg.go.dev/github.com/pierrec/lz4/v4@v4.1.27
-
+github.com/pierrec/lz4/v4 v4.1.30
+https://pkg.go.dev/github.com/pierrec/lz4/v4@v4.1.30
+模块 Sum：h1:cchX8N2DVP668WkElI9QMwVyoNabLkq1LofDHFeIrdg=
+GoModSum：h1:EoQMVJgeeEOMsCqCzqFm2O0cJvljX2nGZjcRIPL34O4=
+模块 zip SHA-256：dc52bd874294d6575db90b25407e52259552a46b51f33bb58b39551fd9fb2221
 
 --- LICENSE | SHA-256 6a358d2540ca14048f02d366f23787c0a480157e58f058113f0e27168dd4e447 ---
 Copyright (c) 2015, Pierre Curto
@@ -9919,8 +10078,6 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
 
 
 ========================================================================
@@ -12448,9 +12605,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-github.com/ulikunitz/xz v0.5.15
-https://pkg.go.dev/github.com/ulikunitz/xz@v0.5.15
-
+github.com/ulikunitz/xz v0.5.17
+https://pkg.go.dev/github.com/ulikunitz/xz@v0.5.17
+模块 Sum：h1:flR0y/x1hgM8EGV1AW3Xll6T413G0glV8UfBwR617V4=
+GoModSum：h1:H9Rt/W6/Qj27PGauhQc6nfCDy7vHpzsOThBSaYDoEhw=
+模块 zip SHA-256：14fd36aba2f4bae6ed85e8b8b2269f3fe5743dc3b6e3d73a3ef7469f20d5cc5e
 
 --- LICENSE | SHA-256 701cbcc144a7c865b072f27547e66ddbf17ac44a3bd21f71149ace02518f107c ---
 Copyright (c) 2014-2022  Ulrich Kunitz
@@ -12481,67 +12640,185 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
+--- cmd/xb/copyright.go | SHA-256 0aa75c9c999aa7564c8e4c786b89dbfdba17890b02f9b05cb724ea688da2772c ---
+// Copyright 2014-2025 Ulrich Kunitz. All rights reserved.
+// Use of this source code is governed by a BSD-style
+// license that can be found in the LICENSE file.
 
---- cmd/gxz/licenses.go | SHA-256 5ba84d32f01877ef90371b3ba41c27ee4a71ba47e45ac530fc7a830fa520910c ---
 package main
 
-const goLicense = `Copyright (c) 2009 The Go Authors. All rights reserved.
+import (
+	"bufio"
+	"bytes"
+	"flag"
+	"fmt"
+	"io"
+	"log"
+	"os"
+	"path/filepath"
+	"strings"
+)
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
+const crUsageString = `xb copyright [options] <path>....
 
+The xb copyright command adds a copyright remark to all go files below path.
+
+  -h  prints this message and exits
+`
+
+func crUsage(w io.Writer) {
+	fmt.Fprint(w, crUsageString)
+}
+
+const copyrightText = `
+Copyright 2014-2025 Ulrich Kunitz. All rights reserved.
+Use of this source code is governed by a BSD-style
+license that can be found in the LICENSE file.
+`
+
+func goComment(text string) string {
+	buf := new(bytes.Buffer)
+	scanner := bufio.NewScanner(strings.NewReader(text))
+	var err error
+	for scanner.Scan() {
+		s := strings.TrimSpace(scanner.Text())
+		if len(s) == 0 {
+			continue
+		}
+		if _, err = fmt.Fprintln(buf, "//", s); err != nil {
+			panic(err)
+		}
+	}
+	if err = scanner.Err(); err != nil {
+		panic(err)
+	}
+	if _, err = fmt.Fprintln(buf); err != nil {
+		panic(err)
+	}
+	return buf.String()
+}
+
+var goCopyright = goComment(copyrightText)
+
+func addCopyright(path string) (err error) {
+	log.Printf("adding copyright to %s", path)
+	src, err := os.Open(path)
+	if err != nil {
+		return err
+	}
+	defer func() {
+		cerr := src.Close()
+		if cerr != nil && err == nil {
+			err = cerr
+		}
+	}()
+	newPath := path + ".new"
+	dst, err := os.Create(newPath)
+	if err != nil {
+		return err
+	}
+	defer func() {
+		cerr := dst.Close()
+		if cerr != nil && err == nil {
+			err = cerr
+		}
+	}()
+	out := bufio.NewWriter(dst)
+	fmt.Fprint(out, goCopyright)
+	scanner := bufio.NewScanner(src)
+	line := 0
+	del := false
+	for scanner.Scan() {
+		line++
+		txt := scanner.Text()
+		if line == 1 && strings.Contains(txt, "Copyright") {
+			del = true
+			continue
+		}
+		if del {
+			s := strings.TrimSpace(txt)
+			if len(s) == 0 {
+				del = false
+			}
+			continue
+		}
+		fmt.Fprintln(out, txt)
+	}
+	if err = scanner.Err(); err != nil {
+		return err
+	}
+	if err = out.Flush(); err != nil {
+		return
+	}
+	err = os.Rename(newPath, path)
+	return
+}
+
+func walkCopyrights(path string, info os.FileInfo, err error) error {
+	if err != nil {
+		return err
+	}
+	if info.IsDir() {
+		return nil
+	}
+	if !strings.HasSuffix(info.Name(), ".go") {
+		return nil
+	}
+	return addCopyright(path)
+}
+
+func copyright() {
+	cmdName := os.Args[0]
+	log.SetPrefix(fmt.Sprintf("%s: ", cmdName))
+	log.SetFlags(0)
+
+	flag.CommandLine = flag.NewFlagSet(cmdName, flag.ExitOnError)
+	flag.Usage = func() { crUsage(os.Stderr); os.Exit(1) }
+
+	help := flag.Bool("h", false, "")
+
+	flag.Parse()
+
+	if *help {
+		crUsage(os.Stdout)
+		os.Exit(0)
+	}
+
+	for _, path := range flag.Args() {
+		fi, err := os.Stat(path)
+		if err != nil {
+			log.Print(err)
+			continue
+		}
+		if !fi.IsDir() {
+			log.Printf("%s is not a directory", path)
+			continue
+		}
+		if err = filepath.Walk(path, walkCopyrights); err != nil {
+			log.Fatalf("%s error %s", path, err)
+		}
+	}
+}
+
+
+--- 源码版权行 | SHA-256 c4598c23129556360e0aeaf187d57870c93836f73acd59b56d9278400a7bd12a ---
+		copyright()
+		updateArgs("copyright")
+	case "copyright":
    * Redistributions of source code must retain the above copyright
-notice, this list of conditions and the following disclaimer.
-   * Redistributions in binary form must reproduce the above
-copyright notice, this list of conditions and the following disclaimer
-in the documentation and/or other materials provided with the
-distribution.
-   * Neither the name of Google Inc. nor the names of its
-contributors may be used to endorse or promote products derived from
-this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-`
-const xzLicense = `Copyright (c) 2014-2022  Ulrich Kunitz
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
+  xb copyright    -- adds copyright statements to relevant files
 * Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* My name, Ulrich Kunitz, may not be used to endorse or promote products
-  derived from this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+* Redistributions of source code must retain the above copyright notice, this
+// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+// Copyright 2014-2025 Ulrich Kunitz. All rights reserved.
+// Copyright 2014-2026 Ulrich Kunitz. All rights reserved.
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
 DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-`
-
-
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+const goLicense = `Copyright (c) 2009 The Go Authors. All rights reserved.
+const xzLicense = `Copyright (c) 2014-2022  Ulrich Kunitz
+copyright notice, this list of conditions and the following disclaimer
 
 ========================================================================
 github.com/vishvananda/netns v0.0.5
