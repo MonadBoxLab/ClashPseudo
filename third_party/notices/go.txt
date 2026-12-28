@@ -4414,6 +4414,76 @@ SOFTWARE.
 
 
 ========================================================================
+github.com/metacubex/chacha20poly1305 v0.1.0
+https://pkg.go.dev/github.com/metacubex/chacha20poly1305@v0.1.0
+模块 Sum：h1:f/PooTfqHVmlcyMYycHOpo3xADqXwuZnIc3fKrRmEnc=
+GoModSum：h1:ANPSsbdKZqSSfzS3+VF9w31QQVuhZVTVSHQB6RzAUd4=
+模块 zip SHA-256：5ae2d2a59342fbe66873e9913081a9afdc01125a31a5c9e0641926b2fa1fadee
+
+--- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+--- PATENTS | SHA-256 96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc ---
+Additional IP Rights Grant (Patents)
+
+"This implementation" means the copyrightable works distributed by
+Google as part of the Go project.
+
+Google hereby grants to You a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable (except as stated in this section)
+patent license to make, have made, use, offer to sell, sell, import,
+transfer and otherwise run, modify and propagate the contents of this
+implementation of Go, where such license applies only to those patent
+claims, both currently owned or controlled by Google and acquired in
+the future, licensable by Google that are necessarily infringed by this
+implementation of Go.  This grant does not include claims that would be
+infringed only as a consequence of further modification of this
+implementation.  If you or your agent or exclusive licensee institute or
+order or agree to the institution of patent litigation against any
+entity (including a cross-claim or counterclaim in a lawsuit) alleging
+that this implementation of Go or any code incorporated within this
+implementation of Go constitutes direct or contributory patent
+infringement, or inducement of patent infringement, then any patent
+rights granted to you under this License for this implementation of Go
+shall terminate as of the date such litigation is filed.
+
+
+--- 源码版权行 | SHA-256 65cc8ad7b5df29844e7d7416c5822d228a1bc85fcae9b4b3b80d995142fb66d5 ---
+// Copyright 2012 The Go Authors. All rights reserved.
+// Copyright 2016 The Go Authors. All rights reserved.
+// Copyright 2018 The Go Authors. All rights reserved.
+// Copyright 2019 The Go Authors. All rights reserved.
+// Copyright 2025 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
+
+========================================================================
 github.com/metacubex/chi v0.1.1
 https://pkg.go.dev/github.com/metacubex/chi@v0.1.1
 
@@ -4459,9 +4529,11 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-github.com/metacubex/cpu v0.1.2
-https://pkg.go.dev/github.com/metacubex/cpu@v0.1.2
-
+github.com/metacubex/cpu v0.1.3
+https://pkg.go.dev/github.com/metacubex/cpu@v0.1.3
+模块 Sum：h1:/UHqWhBaZblHGsXlX04P54Msol2ToeHxk+q2Wa4cJE8=
+GoModSum：h1:09VEt4dSRLR+bOA8l4w4NDuzGZ8n5dkMv7e8axgEeTU=
+模块 zip SHA-256：fe02984418b216cb4b327888df3df1631e2116cd4a863022aa62cfff18e956f7
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -4492,6 +4564,81 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+--- 源码版权行 | SHA-256 a099ea61fdd39909ab0a52d5091a60f26630b18535cff81c73b9abd2774555b0 ---
+// Copyright 2017 The Go Authors. All rights reserved.
+// Copyright 2018 The Go Authors. All rights reserved.
+// Copyright 2019 The Go Authors. All rights reserved.
+// Copyright 2020 The Go Authors. All rights reserved.
+// Copyright 2022 The Go Authors. All rights reserved.
+// Copyright 2023 The Go Authors. All rights reserved.
+// Copyright 2024 The Go Authors. All rights reserved.
+// Copyright 2025 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
+
+========================================================================
+github.com/metacubex/cryptobyte v0.1.0
+https://pkg.go.dev/github.com/metacubex/cryptobyte@v0.1.0
+模块 Sum：h1:xQLEh9vY5hj7CnviGJztUlqSYy6+fbzjr1KZG44/ycc=
+GoModSum：h1:qU+3EsduhCfBVzauZwWEzrEv68yDwF52CIDWB37+Vlg=
+模块 zip SHA-256：ac0e6f8a0688cf76f224f6df7df10c06553cb832bbdde1a7ea237e7b112e28ce
+
+--- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+--- PATENTS | SHA-256 96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc ---
+Additional IP Rights Grant (Patents)
+
+"This implementation" means the copyrightable works distributed by
+Google as part of the Go project.
+
+Google hereby grants to You a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable (except as stated in this section)
+patent license to make, have made, use, offer to sell, sell, import,
+transfer and otherwise run, modify and propagate the contents of this
+implementation of Go, where such license applies only to those patent
+claims, both currently owned or controlled by Google and acquired in
+the future, licensable by Google that are necessarily infringed by this
+implementation of Go.  This grant does not include claims that would be
+infringed only as a consequence of further modification of this
+implementation.  If you or your agent or exclusive licensee institute or
+order or agree to the institution of patent litigation against any
+entity (including a cross-claim or counterclaim in a lawsuit) alleging
+that this implementation of Go or any code incorporated within this
+implementation of Go constitutes direct or contributory patent
+infringement, or inducement of patent infringement, then any patent
+rights granted to you under this License for this implementation of Go
+shall terminate as of the date such litigation is filed.
+
+
+--- 源码版权行 | SHA-256 a4310c94088a06a7f6d4ed281d65db292e2e38c69431f4b18b1c8ff9c78d7748 ---
+// Copyright 2017 The Go Authors. All rights reserved.
 
 ========================================================================
 github.com/metacubex/edwards25519 v1.2.0
@@ -4880,9 +5027,11 @@ Some files carry the "BSD" license, noted at the top of each file:
 
 
 ========================================================================
-github.com/metacubex/hkdf v0.1.0
-https://pkg.go.dev/github.com/metacubex/hkdf@v0.1.0
-
+github.com/metacubex/hkdf v0.1.1
+https://pkg.go.dev/github.com/metacubex/hkdf@v0.1.1
+模块 Sum：h1:iyWWzn2HOHVZGYzQcw2SB6sb6vGlHFgYs8HJRgnz6Ks=
+GoModSum：h1:3seEfds3smgTAXqUGn+tgEJH3uXdsUjOiduG/2EtvZ4=
+模块 zip SHA-256：5bec8769d6349e74a2ce0f1b7db8f1849fbadc63738103a71fe2af63782b97f3
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -4913,11 +5062,17 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+--- 源码版权行 | SHA-256 60711557fa47b20997f09fe818f76ab3f8aa84b839faaa8f9773df47ba24ae13 ---
+// Copyright 2014 The Go Authors. All rights reserved.
+// Copyright 2024 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
 
 ========================================================================
-github.com/metacubex/hpke v0.1.0
-https://pkg.go.dev/github.com/metacubex/hpke@v0.1.0
-
+github.com/metacubex/hpke v0.1.1
+https://pkg.go.dev/github.com/metacubex/hpke@v0.1.1
+模块 Sum：h1:dfnXaCD8GhWQQWYzyQ1xLUcDeGd8FGka4kxInNlPUFk=
+GoModSum：h1:tn7bb+YtIvrEvaLTX4Yt5gJkjFZWpY1NAxO5eobJ4sU=
+模块 zip SHA-256：3f397758ab250c3b6ea98e98436ad6369d1cfb5b0c52d477ccc10a7b159ed726
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -4948,6 +5103,10 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+--- 源码版权行 | SHA-256 5520d8d7982c45d223457ed362670c8b0ebb9cbd68f754ebedc90f1eff5ddc3f ---
+// Copyright 2024 The Go Authors. All rights reserved.
+// Copyright 2025 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
 
 ========================================================================
 github.com/metacubex/http v0.1.8
@@ -6297,9 +6456,11 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 
 ========================================================================
-github.com/metacubex/mlkem v0.1.0
-https://pkg.go.dev/github.com/metacubex/mlkem@v0.1.0
-
+github.com/metacubex/mlkem v0.1.1
+https://pkg.go.dev/github.com/metacubex/mlkem@v0.1.1
+模块 Sum：h1:mSLdEtUsh5Fmct5mw1vEuaj4amCu69UDlIEPBZ8XjB8=
+GoModSum：h1:IYjQJT5UX//B9f0GwEbwCULZSyg0nbQRo5Z1vJds45w=
+模块 zip SHA-256：b78af322d360ee0ed20ee7e9274745eec0c325bc2692517e0e6c597b32b5837c
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -6330,6 +6491,11 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+--- 源码版权行 | SHA-256 2911b0954d9b32f12aec5396312e93ba7f4d7e079d93abee4d5d2624ea96ef21 ---
+// Copyright 2023 The Go Authors. All rights reserved.
+// Copyright 2024 The Go Authors. All rights reserved.
+// Copyright 2025 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
 
 ========================================================================
 github.com/metacubex/naiveproxy-go v0.0.0-20261223031852-b6ff08cb6b1f
@@ -7537,6 +7703,52 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 // Copyright © 2014 Steve Francia <spf@spf13.com>.
 
 ========================================================================
+github.com/metacubex/sha3 v0.1.0
+https://pkg.go.dev/github.com/metacubex/sha3@v0.1.0
+模块 Sum：h1:rw6V8iLp8hUrOiRufIbRIAAaIMoAjmekqcb859plrlE=
+GoModSum：h1:J+l6VdS2s1sK8N3XKF5Lw+SPTxC6F2OfmPtktAK0aSw=
+模块 zip SHA-256：0a49efb462368a8e19a64a09954c14a5692ed5e69d4c6ee6a3011bac94bd4350
+
+--- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+--- 源码版权行 | SHA-256 e037017439e3822d212fb1841b79ac0bd95b3ac736c927bd8e91ada0754c5b1c ---
+// Copyright 2014 The Go Authors. All rights reserved.
+// Copyright 2015 The Go Authors. All rights reserved.
+// Copyright 2017 The Go Authors. All rights reserved.
+// Copyright 2022 The Go Authors. All rights reserved.
+// Copyright 2024 The Go Authors. All rights reserved.
+// Copyright 2025 The Go Authors. All rights reserved.
+// Copyright 2026 The Go Authors. All rights reserved.
+
+========================================================================
 github.com/metacubex/sing v0.5.11
 https://pkg.go.dev/github.com/metacubex/sing@v0.5.11
 模块 Sum：h1:V+vCoZprTG1nUN++2g+ES2nJz3SjsQWmhiOkxkqwoik=
@@ -8695,11 +8907,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-github.com/metacubex/tls v0.1.9
-https://pkg.go.dev/github.com/metacubex/tls@v0.1.9
-模块 Sum：h1:pcHJSwFeHNswF96Z5RQW+j5cmwI2AYPdsNumK6JJSls=
-GoModSum：h1:0XeVdL0cBw+8i5Hqy3lVeP9IyD/LFTq02ExvHM6rzEM=
-模块 zip SHA-256：2066ce21cd24c024de089d2d56cedf3b800e9fc8810d8fb2eff114c507ec6459
+github.com/metacubex/tls v0.1.10
+https://pkg.go.dev/github.com/metacubex/tls@v0.1.10
+模块 Sum：h1:m/YMX2R9clGg9BnunE975V5HxV/8M65/buSjcxXBu/Y=
+GoModSum：h1:NyaBHJZao7yEFCmH/MiYTSFCgzLHVopvRvyMZbVQEm0=
+模块 zip SHA-256：9f922f14580ef91dc603ec5dc96a358d72e9e14f21d8f9009c93c1228ed9d725
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.

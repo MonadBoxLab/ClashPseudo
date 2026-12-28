@@ -8,7 +8,7 @@ require (
 	github.com/metacubex/gvisor v0.0.0-20260922041103-e2cbcd6e7400
 	github.com/metacubex/mihomo v1.19.36
 	github.com/metacubex/sing-tun v0.4.30
-	github.com/metacubex/tls v0.1.9
+	github.com/metacubex/tls v0.1.10
 	github.com/miekg/dns v1.1.74
 	github.com/sirupsen/logrus v1.10.2
 	go.yaml.in/yaml/v3 v3.0.6
@@ -64,13 +64,15 @@ require (
 	github.com/metacubex/bbolt v0.0.0-20260706163408-d4ec34ad7c48 // indirect
 	github.com/metacubex/blake3 v0.1.0 // indirect
 	github.com/metacubex/chacha v0.1.6-0.20250812085457-7b981d42c3ba // indirect
+	github.com/metacubex/chacha20poly1305 v0.1.0 // indirect
 	github.com/metacubex/chi v0.1.1 // indirect
 	github.com/metacubex/connect-ip-go v0.0.0-20260727083417-67ccdb0cf771 // indirect
-	github.com/metacubex/cpu v0.1.2 // indirect
+	github.com/metacubex/cpu v0.1.3 // indirect
+	github.com/metacubex/cryptobyte v0.1.0 // indirect
 	github.com/metacubex/edwards25519 v1.2.0 // indirect
 	github.com/metacubex/fswatch v0.1.1 // indirect
-	github.com/metacubex/hkdf v0.1.0 // indirect
-	github.com/metacubex/hpke v0.1.0 // indirect
+	github.com/metacubex/hkdf v0.1.1 // indirect
+	github.com/metacubex/hpke v0.1.1 // indirect
 	github.com/metacubex/http v0.1.8 // indirect
 	github.com/metacubex/jls-quic-go v0.0.0-20260727080412-732f2fc9a34d // indirect
 	github.com/metacubex/jls-tls v0.0.0-20260723084315-67adc0e2f796 // indirect
@@ -78,7 +80,7 @@ require (
 	github.com/metacubex/kcp-go v0.0.0-20260105040817-550693377604 // indirect
 	github.com/metacubex/mhurl v0.1.0 // indirect
 	github.com/metacubex/mipstack v0.0.0-20261019124225-9a80a07eaeb9 // indirect
-	github.com/metacubex/mlkem v0.1.0 // indirect
+	github.com/metacubex/mlkem v0.1.1 // indirect
 	github.com/metacubex/naiveproxy-go v0.0.0-20261223031852-b6ff08cb6b1f // indirect
 	github.com/metacubex/nftables v0.0.0-20260426003805-208c2c1ba2cb // indirect
 	github.com/metacubex/qpack v0.6.0 // indirect
@@ -86,6 +88,7 @@ require (
 	github.com/metacubex/randv2 v0.2.0 // indirect
 	github.com/metacubex/restls-client-go v0.1.9 // indirect
 	github.com/metacubex/sevenzip v1.6.6-alpha.1 // indirect
+	github.com/metacubex/sha3 v0.1.0 // indirect
 	github.com/metacubex/sing v0.5.11 // indirect
 	github.com/metacubex/sing-mux v0.3.14 // indirect
 	github.com/metacubex/sing-quic v0.0.0-20260904234848-1c242664697a // indirect

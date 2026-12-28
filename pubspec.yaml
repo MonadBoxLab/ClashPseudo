@@ -1,7 +1,7 @@
 name: clash_pseudo
 description: "Clash Pseudo, an Android network routing app by MonadBox Lab."
 publish_to: 'none'
-version: 0.2.27+34
+version: 0.2.28+35
 
 environment:
   sdk: ^3.13.5
