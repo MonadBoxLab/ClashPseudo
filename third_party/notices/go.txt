@@ -5027,11 +5027,11 @@ Some files carry the "BSD" license, noted at the top of each file:
 
 
 ========================================================================
-github.com/metacubex/hkdf v0.1.1
-https://pkg.go.dev/github.com/metacubex/hkdf@v0.1.1
-模块 Sum：h1:iyWWzn2HOHVZGYzQcw2SB6sb6vGlHFgYs8HJRgnz6Ks=
+github.com/metacubex/hkdf v0.1.2
+https://pkg.go.dev/github.com/metacubex/hkdf@v0.1.2
+模块 Sum：h1:rpn/rSKAXYFjX4tSHjp3Bv8hu144wx4jvpMSiXaJkbk=
 GoModSum：h1:3seEfds3smgTAXqUGn+tgEJH3uXdsUjOiduG/2EtvZ4=
-模块 zip SHA-256：5bec8769d6349e74a2ce0f1b7db8f1849fbadc63738103a71fe2af63782b97f3
+模块 zip SHA-256：1a66de29e7063201577be72722a0056c4c7dabf413cce17cc500deed41dd9180
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -5062,17 +5062,16 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
---- 源码版权行 | SHA-256 60711557fa47b20997f09fe818f76ab3f8aa84b839faaa8f9773df47ba24ae13 ---
+--- 源码版权行 | SHA-256 3ab4d646df526f17b4088804e609c95744490855d1e837ef69743d4fcadfd039 ---
 // Copyright 2014 The Go Authors. All rights reserved.
 // Copyright 2024 The Go Authors. All rights reserved.
-// Copyright 2026 The Go Authors. All rights reserved.
 
 ========================================================================
-github.com/metacubex/hpke v0.1.1
-https://pkg.go.dev/github.com/metacubex/hpke@v0.1.1
-模块 Sum：h1:dfnXaCD8GhWQQWYzyQ1xLUcDeGd8FGka4kxInNlPUFk=
-GoModSum：h1:tn7bb+YtIvrEvaLTX4Yt5gJkjFZWpY1NAxO5eobJ4sU=
-模块 zip SHA-256：3f397758ab250c3b6ea98e98436ad6369d1cfb5b0c52d477ccc10a7b159ed726
+github.com/metacubex/hpke v0.1.2
+https://pkg.go.dev/github.com/metacubex/hpke@v0.1.2
+模块 Sum：h1:7vBs/I99fMBJz7tUk2l6PL1CwsFJ43RYjGuSsyQ38rI=
+GoModSum：h1:a4DeFTP1iiDhyKVCXbaRccck54/yvvEq7uGN1UqgYFc=
+模块 zip SHA-256：2a1be56c6a38971ea8ed0ebdc2206cd9587e08d483df5d8a7832f9239300b439
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -6456,11 +6455,11 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 
 ========================================================================
-github.com/metacubex/mlkem v0.1.1
-https://pkg.go.dev/github.com/metacubex/mlkem@v0.1.1
-模块 Sum：h1:mSLdEtUsh5Fmct5mw1vEuaj4amCu69UDlIEPBZ8XjB8=
-GoModSum：h1:IYjQJT5UX//B9f0GwEbwCULZSyg0nbQRo5Z1vJds45w=
-模块 zip SHA-256：b78af322d360ee0ed20ee7e9274745eec0c325bc2692517e0e6c597b32b5837c
+github.com/metacubex/mlkem v0.1.2
+https://pkg.go.dev/github.com/metacubex/mlkem@v0.1.2
+模块 Sum：h1:wQNt9mQPxAxYN6lRARJzBcg4ARxv7U0zSbhc1Fvd+yo=
+GoModSum：h1:C88Ifd5vINyre+XE9f2kDTpQjt9UUZoINY5z3n7FOaw=
+模块 zip SHA-256：ec79279f3898b0f59abced6c01e2b0f99964a9c0b522b9a199ed0be05e79ec8e
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -7703,11 +7702,11 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 // Copyright © 2014 Steve Francia <spf@spf13.com>.
 
 ========================================================================
-github.com/metacubex/sha3 v0.1.0
-https://pkg.go.dev/github.com/metacubex/sha3@v0.1.0
-模块 Sum：h1:rw6V8iLp8hUrOiRufIbRIAAaIMoAjmekqcb859plrlE=
+github.com/metacubex/sha3 v0.1.1
+https://pkg.go.dev/github.com/metacubex/sha3@v0.1.1
+模块 Sum：h1:WqFPUEyAOGAGhDyDNOvo+lrwef8EBD2fFSP87mBnnR4=
 GoModSum：h1:J+l6VdS2s1sK8N3XKF5Lw+SPTxC6F2OfmPtktAK0aSw=
-模块 zip SHA-256：0a49efb462368a8e19a64a09954c14a5692ed5e69d4c6ee6a3011bac94bd4350
+模块 zip SHA-256：0060dce6bc5ccf30be1b08b3b01041233829bee3073349ef14b7237f34b04b41
 
 --- LICENSE | SHA-256 911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad ---
 Copyright 2009 The Go Authors.
@@ -8907,11 +8906,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-github.com/metacubex/tls v0.1.10
-https://pkg.go.dev/github.com/metacubex/tls@v0.1.10
-模块 Sum：h1:m/YMX2R9clGg9BnunE975V5HxV/8M65/buSjcxXBu/Y=
-GoModSum：h1:NyaBHJZao7yEFCmH/MiYTSFCgzLHVopvRvyMZbVQEm0=
-模块 zip SHA-256：9f922f14580ef91dc603ec5dc96a358d72e9e14f21d8f9009c93c1228ed9d725
+github.com/metacubex/tls v0.1.11
+https://pkg.go.dev/github.com/metacubex/tls@v0.1.11
+模块 Sum：h1:6GFIV2Y6iL6L0uysYwNUCbBCpyeD2RNATear0BaPTwk=
+GoModSum：h1:ZvA+07LZtc7SiVaeba2QRv0xAGUMFXCbOcS8r9jXo+Q=
+模块 zip SHA-256：5a0340d87d05073c199349be35a03c9b41a65dd1288c6fab6e2ea101dbc60b1b
 
 --- LICENSE | SHA-256 22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287 ---
 Copyright 2009 The Go Authors.
@@ -10082,11 +10081,11 @@ upstream project. See LICENSE for the applicable license.
 
 
 ========================================================================
-github.com/miekg/dns v1.1.74
-https://pkg.go.dev/github.com/miekg/dns@v1.1.74
-模块 Sum：h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
+github.com/miekg/dns v1.1.75
+https://pkg.go.dev/github.com/miekg/dns@v1.1.75
+模块 Sum：h1:98vcGi96zcw4XGBGYoBBNdKutmGIvrdI22oXzI52vzA=
 GoModSum：h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
-模块 zip SHA-256：185cba65412b17aabb691752f57e3df6d1b5d009f13dc5f6fd7704495ce064c3
+模块 zip SHA-256：127fbceb68139f1d168de9473469703c7c3b8ba56e88d972c5ebb6579014e84f
 
 --- AUTHORS | SHA-256 74a7b790488334d8a15bb0349ef1ceed3d4bb107f1c175460d5049217f0b5b89 ---
 Miek Gieben <miek@miek.nl>
