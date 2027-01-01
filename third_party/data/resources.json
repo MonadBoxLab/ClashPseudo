@@ -1,5 +1,5 @@
 {
-  "application": "0.2.31+38",
+  "application": "0.2.32+39",
   "dependencies": {
     "android": {
       "androidx.test:runner": {
@@ -105,14 +105,14 @@
   "resources": {
     "asn": {
       "encoding": "gzip",
-      "installedBytes": 9732632,
-      "installedSha256": "c9d3c3f57a9dc394e754094f5ff8d596857066efd4a5a862afe817bc97b98f66",
+      "installedBytes": 9751778,
+      "installedSha256": "b80b12c66f6c9659397961d48bf591a3217d33b22d05cff0ce7638f31f387091",
       "kind": "asn",
       "sourcePage": "https://db-ip.com/db/download/ip-to-asn-lite",
-      "sourceUrl": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.mmdb.gz",
-      "storedBytes": 5282796,
-      "storedSha256": "40a9148609ed5ac359333ef25ded3c15d96ec81f5a54379e2b656c35f56fb83f",
-      "version": "2026-12"
+      "sourceUrl": "https://download.db-ip.com/free/dbip-asn-lite-2027-01.mmdb.gz",
+      "storedBytes": 5285610,
+      "storedSha256": "119c5d28f47492dc2695bbccc739dd4af977b6d2f2e71fe5306a75c83e34f87d",
+      "version": "2027-01"
     },
     "ca": {
       "certificateRoots": 113,
@@ -146,26 +146,26 @@
     },
     "geosite": {
       "encoding": "identity",
-      "installedBytes": 2470285,
-      "installedSha256": "1348511b7f8711e7c6f533847884f62c48269d86950663f58126c8ff0053468b",
+      "installedBytes": 2470400,
+      "installedSha256": "799f86272a7d1671c19d4b377e6ff991d29a19afc5db40ab2a1992fc503027e5",
       "kind": "geosite",
       "licenseSha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "sourceCommit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
-      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20261231063245/dlc.dat",
-      "storedBytes": 2470285,
-      "storedSha256": "1348511b7f8711e7c6f533847884f62c48269d86950663f58126c8ff0053468b",
-      "version": "20261231063245"
+      "sourceCommit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
+      "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/download/20270101043415/dlc.dat",
+      "storedBytes": 2470400,
+      "storedSha256": "799f86272a7d1671c19d4b377e6ff991d29a19afc5db40ab2a1992fc503027e5",
+      "version": "20270101043415"
     },
     "mmdb": {
       "encoding": "gzip",
-      "installedBytes": 8412283,
-      "installedSha256": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
+      "installedBytes": 7962079,
+      "installedSha256": "a2d8a07ed22d90d5847c326d275a7de2392bd250ee8859cce8caea6c9ee20f7d",
       "kind": "mmdb",
       "sourcePage": "https://db-ip.com/db/download/ip-to-country-lite",
-      "sourceUrl": "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz",
-      "storedBytes": 4166653,
-      "storedSha256": "377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521",
-      "version": "2026-12"
+      "sourceUrl": "https://download.db-ip.com/free/dbip-country-lite-2027-01.mmdb.gz",
+      "storedBytes": 3972655,
+      "storedSha256": "450922c77ec0a503ef08e2c08eedfc475ce7f82f4021bd7941a8b32cdd1d33b5",
+      "version": "2027-01"
     }
   },
   "sourceInputs": {
@@ -191,13 +191,13 @@
         "sourceUrl": "https://github.com/v2fly/geoip/archive/bd11b354751ae8b63d3d1b4f9a5d9b8a64da997f.tar.gz"
       },
       {
-        "bytes": 361751,
-        "file": "domain-list-community-a54b319844636541ebe75d7b0d35cf390cd631a6.tar.gz",
+        "bytes": 361866,
+        "file": "domain-list-community-6b562c47662274fd1c274e0ff6add469d31e3d14.tar.gz",
         "inputs": [],
         "kind": "geosite",
-        "sha256": "c0709257f623d5ff04ad9ceb7de8b978ec82fc14f45f08da9064c8c61f0da500",
-        "sourceCommit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
-        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/a54b319844636541ebe75d7b0d35cf390cd631a6.tar.gz"
+        "sha256": "8d848d0239e3a9b392b4a79a2052e1f9382d13331ca473c7a97124a8bb73bae3",
+        "sourceCommit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
+        "sourceUrl": "https://github.com/v2fly/domain-list-community/archive/6b562c47662274fd1c274e0ff6add469d31e3d14.tar.gz"
       }
     ],
     "version": 1
